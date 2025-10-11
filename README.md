@@ -110,10 +110,6 @@ A1. Deep learning fundamentals and trends.
 - Wait for progress bar completion  
 - Then click **⬇️ Download PDF**
 
-<p align="center">
-  <img src="assets/gradio_ui_demo.png" alt="Gradio UI Demo" width="700">
-</p>
-
 ---
 
 ## 📁 Project Structure
